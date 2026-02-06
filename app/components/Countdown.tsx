@@ -42,11 +42,22 @@ export default function Countdown() {
 
      
 
-      {/* BOTON */}
-      <button className="flex items-center gap-2 px-4 py-2 bg-white shadow rounded-md text-sm">
-        <span className="text-lg"></span>
-        Agendar Recordatorio
-      </button>
+     <button
+      onClick={() =>
+        window.open(
+          "https://www.google.com/calendar/render?action=TEMPLATE" +
+            "&text=Boda+Edith+y+Osvaldo" +
+            "&dates=20260912T190000/20260912T230000" +
+            "&details=¡Nos+casamos!+Te+esperamos+Osvaldo+Edith." +
+            "&location=La+Copula.",
+          "_blank"
+        )
+      }
+      className="flex items-center gap-2 px-4 py-2 bg-white shadow rounded-md text-sm"
+    >
+      Agendar Recordatorio
+    </button>
+
     </section>
   );
 }

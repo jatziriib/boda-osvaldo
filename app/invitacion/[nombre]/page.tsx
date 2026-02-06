@@ -43,12 +43,17 @@ export default async function InvitacionPage({ params }: Props) {
 
 
       <Countdown />
+      <section className="py-6 text-center">
+        <p className={`${greatVibes.className} text-3xl md:text-4xl mb-2`}>
+          {invitado.nombre.replaceAll("_", " ")}
+        </p>
 
-      <section className="py-6">
-        <p className="text-lg">
-          <strong>{invitado.invitados}</strong> Personas
+
+        <p className="text-lg text-gray-700">
+          <strong>{invitado.invitados}</strong> Pases Asignados
         </p>
       </section>
+
       <img
         src="/ceremonia.png"
         className="mx-auto mt-6 max-w-[360px]"

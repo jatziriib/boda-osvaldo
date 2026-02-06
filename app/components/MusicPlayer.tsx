@@ -38,7 +38,7 @@ export default function MusicPlayer() {
           ))}
         </div>
 
-        <audio ref={audioRef} src="/musica.mp3" />
+        <audio ref={audioRef} src="/cancion.mp3" />
       </div>
     </div>
   );
