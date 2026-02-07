@@ -30,19 +30,16 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-[#B6B4B5]">
-      <form
-        onSubmit={handleLogin}
-        className="bg-white p-8 rounded-2xl shadow-lg w-80"
-      >
-        <h1 className="text-2xl font-bold text-gray-800 mb-4 text-center">
+    <main className="min-h-screen flex items-center justify-center  text-black">
+      <form className="bg-white p-8 rounded-2xl shadow-lg w-80" onSubmit={handleLogin}>
+        <h1 className="text-2xl font-bold mb-4 text-center">
           Accede a tu invitación
         </h1>
 
         <input
           type="text"
           placeholder="Usuario"
-          className="border border-gray-300 w-full p-2 mb-3 rounded focus:outline-none focus:ring-2 focus:ring-gray-400"
+          className="border border-gray-300 w-full p-2 mb-3 rounded focus:outline-none focus:ring-2 focus:ring-[#a8e6cf]"
           value={usuario}
           onChange={(e) => setUsuario(e.target.value)}
           required
@@ -51,19 +48,19 @@ export default function LoginPage() {
         <input
           type="password"
           placeholder="Contraseña"
-          className="border border-gray-300 w-full p-2 mb-3 rounded focus:outline-none focus:ring-2 focus:ring-gray-400"
+          className="border border-gray-300 w-full p-2 mb-3 rounded focus:outline-none focus:ring-2 focus:ring-[#a8e6cf]"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
         />
 
         {error && (
-          <p className="text-red-500 text-sm mb-3 text-center">
+          <p className="text-red-600 text-sm mb-3 text-center">
             {error}
           </p>
         )}
 
-        <button className="bg-gray-800 text-white w-full py-2 rounded-full hover:bg-gray-900 transition">
+        <button className="bg-[#a8e6cf] text-black w-full py-2 rounded-full hover:bg-[#97d9bd] transition">
           Entrar
         </button>
       </form>
